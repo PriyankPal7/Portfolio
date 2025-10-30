@@ -1,0 +1,115 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.main_body{
+    background-color: #e6dace;
+    display: block;
+    height: 120vh;
+
+}
+.main_body h1{
+    text-align: center;
+    font-family: poppins;
+}
+.text{
+    margin: auto;
+    margin-top: 20px;
+    width: 50vw;
+    height: 238px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding: 25px; */
+    background-color: #e6dace;
+}
+
+.square{
+    height: 20px;
+    width:  20px;
+    
+    background-color: blue;
+}
+.text{
+    /* display: flex; */
+    
+}
+ .text h1{
+    position: relative;
+ }
+
+.text h1::before{
+    
+    content: '';
+    position: absolute;
+    right: 105%;
+    width: 20px;
+    height: 20px;
+    margin-top: 14px;
+    /* padding: 5px; */
+    background-color: #0050ff;
+
+}
+.contactform{
+    background-color: white;
+    width: 50vw;
+    padding-top: 50px;
+    font-family: roboto;
+    font-weight: bold;
+
+    /* height: 100%; */
+    margin: auto;
+    /* margin-top: 0px; */
+}
+form {
+    a{
+        text-decoration: none;
+
+        /* outline:  */
+    }
+}
+
+.contactform form input{
+    border: none;
+    outline: none;
+    border-bottom: 1px solid black;
+}
+form input:hover{
+    border-color: blue;
+}
+.name{
+    display: flex;
+    padding: 5px;
+    font-family: roboto;
+    justify-content: space-around;
+}
+#fname,#lname{
+    margin-left: -75px;
+}
+#email,#subject,#message,button{
+    margin-left: 110px;
+    margin-top: 27.6px;
+    margin-bottom: 37.6px;
+
+
+}
+#email-input,#subject-input,#textarea-input{
+    width: 90%;
+    padding-left: 50px;
+}
+#square{
+    height: 20px;
+    width: 20px;
+    background-color: blue;
+    display: inline-block;
+}
+button{
+    background-color: #0050ff;
+    width: 100px;
+    height: 40px;
+    color: white;
+    border-radius: 20px;
+    font-weight: bold;
+    border: none;
+}

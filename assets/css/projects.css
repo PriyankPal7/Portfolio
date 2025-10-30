@@ -1,0 +1,98 @@
+*{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+.main_body{
+    background-color: #e6dace;
+    display: block;
+    height: 220vh;
+
+}
+.main_body h1{
+    text-align: center;
+    font-family: poppins;
+}
+.text{
+    margin: auto;
+    margin-top: 20px;
+    width: 50vw;
+    height: 238px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* padding: 25px; */
+    background-color: #e6dace;
+}
+.text h1{
+    position: relative;
+    margin-top: 100px;
+ }
+
+.text h1::before{
+    
+    content: '';
+    position: absolute;
+    right: 105%;
+    width: 20px;
+    height: 20px;
+    margin-top: 14px;
+    /* padding: 5px; */
+    background-color: #0050ff;
+}
+.text p{
+    font-family: roboto;
+    margin: 50px;
+    line-height: 1.5em;
+    font-size: 17px;
+    text-align: center;
+}
+.card{
+    margin: auto;
+    width: 50vw;
+    font-family: roboto;
+    height: 50vh;
+    margin-top: 50px;
+    
+}
+.card .textcard{
+    width: 60%;
+    height: 100%;
+    background-color: white;
+}
+#cardimg1{
+    /* background-image: url('assets/images/Leaflet.avif'); */
+    background-size: cover;
+    background-image: url("https://static.wixstatic.com/media/11062b_6369a82539704f78b4fffed0ef058629~mv2_d_2346_1998_s_2.jpg/v1/crop/x_242,y_0,w_1590,h_1993/fill/w_403,h_505,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Leaflet.jpg");
+    height: 100%;
+    width: 40%;
+}
+.card1,.card2,.card3{
+    display:flex;
+}
+
+#cardimg2{
+    height: 100%;
+    width: 40%;
+    background-size: cover;
+    /* background-image: url("https://static.wixstatic.com/media/84770f_30b5b37a554c487d85fffde598298a77~mv2.jpg/v1/crop/x_429,y_0,w_1514,h_1900/fill/w_403,h_505,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Website_Mockup.jpg"); */
+    background-image: url("../images/Website_Mockup.avif");
+}
+#cardimg3{
+    height: 100%;
+    width: 40%;
+    background-size: cover;
+    background-image: url("../images/App\ Screen.avif");
+}
+.textcard h2{
+    color: blue;
+    margin-top: 50px;
+    padding-left: 15px;
+}
+.textcard p:first-of-type{
+    padding-left: 15px;
+}
+.second{
+    padding: 25px;
+}

@@ -1,0 +1,90 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.main_body{
+    background-color: #e6dace;
+    display: block;
+    height: auto;
+}
+.card{
+    margin: auto;
+    width: 50vw;
+    background-color: white;
+    font-family: roboto;
+    height: 50vh;
+    margin-top: 50px;
+    
+}
+.card2,.card3,.card4,.card5,.card6{
+    display: flex;
+}
+.text1{
+    height: 100%;
+    width: 40%;
+    font-family: roboto;
+    padding-top: 100px;
+    padding-left: 40px;
+    
+}
+.textbox{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.textcard{
+    height: 100%;
+    width: 60%;
+    font-family: roboto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    /* text-align: left; */
+}
+.card2,.card3,.card4,.card5 {
+  /* color: blue; */
+}
+.text1 h3{
+    color: blue;
+}
+#fcard{
+    background-color: #e6dace;
+}
+#label{
+    display: flex;
+    margin-bottom: 10px;
+    justify-content: space-between;
+}
+#label button{
+    background-color: #0050ff;
+    width: 120px;
+    height: 40px;
+    color: white;
+    border-radius: 20px;
+    font-weight: bold;
+    border: none;
+}
+#label button:hover{
+    border: 2px solid blue;
+    border-radius: 20px;
+    font-weight: bold;
+    color: black;
+    background-color: #e6dace;
+
+}
+.card6{
+    height: 75vh;
+    padding-top: 50px;
+    padding-left: 40px;
+    display: block;
+    font-family: roboto;
+}
+.list{
+    display: flex;
+    column-gap: 20px;
+}

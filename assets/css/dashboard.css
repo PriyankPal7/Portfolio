@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    padding: 10px;
+    justify-content: space-between;
+    font-family: ubuntu;
+    height: 20vh;
+}
+input{
+    border: none;
+    outline: none;
+}
+.rh{
+    display: flex;
+    gap: 10px;
+    
+}
+.icons{
+    display: flex;
+    justify-content: center;
+
+}
+.rbodyheader{
+    display: flex;
+    height: 10vh;
+    padding: 10px;
+    width: 100%;
+    font-family: ubuntu;
+    justify-content: space-between;
+}
+.icons ul li{
+    height: 70px;
+    width: 68px;
+}
+.lbody{
+    width: 15vw;
+    
+}
+.rbody{
+    width: 70vw;
+    background-color: #f2edf3;
+}
+.container{
+    height: 259.77px;
+    width: 1220.8px;
+    display: flex;
+    gap: 20px;
+    background-color: #f2edf3;
+}
+.rbody header{
+    width: 100%;
+}
+.container div{
+    width: 366.9px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-bottom: 40px;
+    height: 219.78px;
+}
+#c1{background-color: pink;
+
+}
+#c2{
+background-color: dodgerblue;
+}
+#c3{
+ background-color: #79d8cf;
+}
+.lbody ul li{
+    padding: 10px;
+    font-family: ubuntu;
+}
+main{
+    display: flex;
+}
